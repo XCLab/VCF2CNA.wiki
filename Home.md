@@ -1,4 +1,4 @@
-[FlowChart](files/path/to/file "ALT TEXT")
+[FlowChart](https://github.com/XCLab/VCF2CNA/blob/master/Figure1_flowchart.pdf "ALT TEXT")
 
 
 ## Mandatory Arguments
