@@ -1,4 +1,4 @@
-
+[FlowChart](files/path/to/file "ALT TEXT")
 
 
 ## Mandatory Arguments
