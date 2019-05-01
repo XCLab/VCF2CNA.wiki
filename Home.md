@@ -1,4 +1,4 @@
-[[https://github.com/XCLab/VCF2CNA/blob/master/Figure1_flowchart.pdf|alt=octocat]]
+
 
 
 ## Mandatory Arguments
